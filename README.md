@@ -2,11 +2,12 @@
 
 **AI Engineer & Full-Stack Developer** based in Ho Chi Minh City, Vietnam.
 
-I build practical **AI/NLP & Computer Vision systems** (fake review detection, ABSA, real-time local OCR) and **production-ready Full-Stack web & edge applications** (React 19, TypeScript, PostgreSQL/Supabase, Cloudflare Workers).
+I build production-hardened **Applied AI / RAG / NLP & Computer Vision systems** (multi-tenant document intelligence, Hybrid Vector + BM25 RAG, ABSA, real-time local OCR) and **Full-Stack web & edge applications** (React, TypeScript, Cloudflare Workers/D1/Vectorize, PostgreSQL/Supabase).
 
+- **Flagship Live AI SaaS:** [veridoc-ai.vhug.workers.dev](https://veridoc-ai.vhug.workers.dev)
+- **Live POS / ERP SaaS:** [plastistock.pages.dev](https://plastistock.pages.dev)
 - **Website / Blog:** [myblogs.vhug.workers.dev](https://myblogs.vhug.workers.dev)
-- **Live SaaS / POS Demo:** [plastistock.pages.dev](https://plastistock.pages.dev)
-- **Focus:** Applied AI Engineering, Reliable Backend/DB Design, Full-Stack TypeScript
+- **Focus:** Applied AI Engineering, LLM Evaluation, Multi-Tenant Security, Full-Stack TypeScript
 
 ---
 
@@ -14,6 +15,7 @@ I build practical **AI/NLP & Computer Vision systems** (fake review detection, A
 
 | Project | Domain | Stack | Engineering Highlights |
 | --- | --- | --- | --- |
+| **[VeriDoc AI](https://github.com/Hugz211104/VeriDocAI)** ([Live](https://veridoc-ai.vhug.workers.dev)) | Applied AI SaaS & Full-Stack | Cloudflare Workers, Workers AI (Llama 3.3, BGE-M3), Vectorize v2, D1, Supabase Auth, React 18, TypeScript | *Flagship Multi-Tenant Document Intelligence* — Server-side `toMarkdown` + LLM extraction, deterministic math & `(Tax ID, Invoice #)` dedup gate, `APPROVED` lock + audited `OWNER` reopen, tenant-isolated Hybrid RAG (Vectorize + RRF) with abstention, SSRF-safe HMAC-SHA256 webhooks, 8/8 security suite & 100-invoice CI eval gate (100% pass). |
 | **[VietTrust-Ecom](https://github.com/Hugz211104/VietTrust-Ecom)** | AI / NLP & Full-Stack | Python, NLP/ABSA, JS, Cloudflare | *Graduation Thesis* — Vietnamese e-commerce review trust scoring: detects seeding/reward-seeking spam & runs Aspect-Based Sentiment Analysis (ABSA) to re-rank products fairly. |
 | **[PlastiStock](https://github.com/Hugz211104/plasticstock)** ([Live](https://plastistock.pages.dev)) | Full-Stack POS & ERP | React 19, TypeScript, Supabase PostgreSQL, Tailwind v4 | Atomic PL/pgSQL RPCs, deterministic row locking (`ORDER BY sku_id FOR UPDATE`), idempotency keys, Weighted Average Cost (WAC), 3-role RLS, multi-tab POS, dynamic VietQR & 80mm thermal receipts. |
 | **[VH-trans-screen](https://github.com/Hugz211104/VH-trans-screen)** ([v1.2.0](https://github.com/Hugz211104/VH-trans-screen/releases/latest)) | Computer Vision / Desktop | Python, Local OCR, Win32 Overlay | Real-time Windows game screen translator with click-through transparent Vietnamese overlay, deduplication & native Windows release. |
@@ -30,10 +32,10 @@ I build practical **AI/NLP & Computer Vision systems** (fake review detection, A
 
 ## Core Tech Stack
 
-- **AI / ML & Data:** Python, NLP (ABSA, Spam/Seeding Detection), Computer Vision (CNN, OCR), Scikit-learn, PCA, Docker
-- **Frontend & Mobile:** React 19, TypeScript, Vite, Tailwind CSS v4, Astro, Flutter (Dart), Three.js / WebXR
-- **Backend, DB & Edge:** PostgreSQL, Supabase (PL/pgSQL RPC, RLS, Edge Functions), Cloudflare Workers & D1, Firebase / Firestore
-- **Other Languages & Tooling:** C#, Kotlin, SQL, Vitest, Git, GitHub Actions
+- **AI / ML & RAG:** Cloudflare Workers AI (Llama 3.3, BGE-M3), Vectorize, Hybrid RAG (RRF), LLM Evaluation, Python, NLP (ABSA, Spam Detection), Computer Vision (CNN, OCR), Scikit-learn
+- **Frontend & Mobile:** React 18/19, TypeScript, Vite, Tailwind CSS, Astro, Flutter (Dart), Three.js / WebXR
+- **Backend, DB & Edge:** Cloudflare Workers & D1, PostgreSQL, Supabase (Auth/JWKS, PL/pgSQL RPC, RLS), HMAC Webhooks, Firebase / Firestore
+- **Other Languages & Tooling:** C#, Kotlin, SQL, Node Test Runner, Vitest, Docker, Git, GitHub Actions
 
 ---
 
